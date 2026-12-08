@@ -1,0 +1,13 @@
+{
+  "integration": "1",
+  "default_view": "forums",
+  "navigation": "1",
+  "description": "1",
+  "children": "1",
+  "counts": "1",
+  "recent": "1",
+  "secondary": "1",
+  "density": "comfortable",
+  "corners": "theme",
+  "category_color": "1"
+}

@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of el-choco/subforums.** Not for installation: use [Packagist](https://packagist.org/packages/el-choco/subforums) or the [upstream repository](https://github.com/el-choco/subforums).
 
-**0** versions archived · Latest: [`0.1.0-beta.1`](https://github.com/flarchive/el-choco-subforums/tree/archive/v0.1.0-beta.1) · License: `MIT` · Flarum: `^2.0.2`
+**1** versions archived · Latest: [`0.1.0-beta.1`](https://github.com/flarchive/el-choco-subforums/tree/archive/v0.1.0-beta.1) · License: `MIT` · Flarum: `^2.0.2`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `0.1.0-beta.1` | 2026-12-08 | `^2.0.2` | [Browse](https://github.com/flarchive/el-choco-subforums/tree/archive/v0.1.0-beta.1) |
 
 Catalog entry: [packages/el-choco-subforums.json](https://github.com/flarchive/archive-index/blob/main/packages/el-choco-subforums.json)
 
